@@ -10,4 +10,7 @@ wheels/
 .venv
 
 # Project files
+.python-version
 game_state.jsonl
+game_events.jsonl
+uv.lock
